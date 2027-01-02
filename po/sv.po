@@ -1,14 +1,14 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR Red Hat Inc.
 # This file is distributed under the same license as the virt-v2v package.
-# Daniel Nylander <po@danielnylander.se>, 2026.
+# Daniel Nylander <po@danielnylander.se>, 2026, 2027.
 msgid ""
 msgstr ""
 "Project-Id-Version: virt-v2v 2.13.10\n"
-"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/enter_bug.cgi?"
-"component=libguestfs&product=Virtualization+Tools\n"
+"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/"
+"enter_bug.cgi?component=libguestfs&product=Virtualization+Tools\n"
 "POT-Creation-Date: 2026-04-29 12:01+0100\n"
-"PO-Revision-Date: 2026-11-30 16:40+0000\n"
+"PO-Revision-Date: 2027-01-02 13:53+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/"
 "libguestfs/virt-v2v-master/sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. common/mltools/tools_utils.ml:239
 #: input/input_ova.ml:340 input/input_ova.ml:145
@@ -38,7 +38,7 @@ msgstr "%s (ignoreras)"
 
 #: common/mltools/checksums.ml:71
 msgid "%s did not return any output"
-msgstr "%s returnerade ingen utdata"
+msgstr "%s returnerade inga utdata"
 
 #: common/mlcustomize/customize_run.ml:188
 msgid "%s does not exist in the guest"
@@ -267,7 +267,7 @@ msgstr ""
 
 #: v2v/v2v.ml:151 inspector/inspector.ml:142 in-place/in_place.ml:148
 msgid "--mac ip prefix length field is out of range"
-msgstr "--mac IP-prefixlängdsfältet ligger utanför intervallet"
+msgstr "fältet för IP-prefixlängd i --mac ligger utanför intervallet"
 
 #: v2v/v2v.ml:349
 msgid "--parallel parameter must be >= 1"
@@ -279,7 +279,7 @@ msgstr "-i disk: förväntade en diskavbildning (filnamn) på kommandoraden"
 
 #: input/input_xen_ssh.ml:65
 msgid "-i libvirt: expecting -ic parameter for Xen over SSH connection"
-msgstr "-i libvirt: förväntade parametern -ic för Xen via SSH-anslutning"
+msgstr "-i libvirt: förväntade parametern -ic för anslutning till Xen via SSH"
 
 #: input/input_vddk.ml:142 input/input_vcenter_https.ml:88
 #: input/input_nfc.ml:99
@@ -456,7 +456,7 @@ msgid ""
 "-o ovirt-upload: output password file was not specified, use ‘-op’ to point "
 "to a file which contains the password used to connect to the oVirt server"
 msgstr ""
-"-o ovirt-upload: utdatafilen med lösenord angavs inte; använd ”-op” för att "
+"-o ovirt-upload: lösenordsfilen för utdata angavs inte; använd ”-op” för att "
 "ange en fil som innehåller lösenordet till oVirt-servern"
 
 #: output/output_ovirt_upload.ml:83
@@ -582,7 +582,7 @@ msgstr "Lägger till en rad i %s"
 
 #: common/mlcustomize/customize_cmdline.ml:211
 msgid "Change the owner user and group ID of a file or directory"
-msgstr "Ändra ägande användare och grupp-ID för en fil eller katalog"
+msgstr "Ändra ägarens användar-ID och grupp-ID för en fil eller katalog"
 
 #: common/mlcustomize/customize_cmdline.ml:200
 msgid "Change the permissions of a file"
@@ -680,7 +680,7 @@ msgstr "Visa version och avsluta"
 
 #: common/mlcustomize/customize_cmdline.ml:507
 msgid "Do not relabel files with correct SELinux labels"
-msgstr "Ometiketterar inte filer med korrekta SELinux-etiketter"
+msgstr "Ometikettera inte filer med korrekta SELinux-etiketter"
 
 #: v2v/v2v.ml:255 inspector/inspector.ml:189 in-place/in_place.ml:201
 msgid "Don't trim filesystems before conversion"
@@ -745,10 +745,8 @@ msgid "FILE:LINE"
 msgstr "FIL:RAD"
 
 #: common/mlcustomize/customize_cmdline.ml:394
-#, fuzzy
-#| msgid "FILENAME"
 msgid "FILE:NAME:VALUE"
-msgstr "FILNAMN"
+msgstr "FIL:NAMN:VÄRDE"
 
 #: common/mlcustomize/customize_cmdline.ml:217
 msgid "FILENAME"
@@ -837,7 +835,7 @@ msgstr ""
 "(alla inställningar är valfria):\n"
 "\n"
 "  -io nfc-cookie=COOKIE        NFC-cookie\n"
-"  -io nfc-file=FILE            Åsidosätt parametern file= för nbdkit-nfc-"
+"  -io nfc-file=FIL            Åsidosätt parametern file= för nbdkit-nfc-"
 "plugin\n"
 "  -io nfc-nfchostport=PORT     NFC nfchostport\n"
 "  -io nfc-port=PORT            NFC-port\n"
@@ -877,9 +875,9 @@ msgstr ""
 "\n"
 "  -io vddk-compression=COMPR   Ange VDDK-komprimeringsläge (se\n"
 "                                 dokumentationen för nbdkit-vddk-plugin)\n"
-"  -io vddk-config=FILE         VDDK-konfigurationsfil\n"
+"  -io vddk-config=FIL         VDDK-konfigurationsfil\n"
 "  -io vddk-cookie=COOKIE       VDDK-cookie\n"
-"  -io vddk-file=FILE           Åsidosätt parametern file= för nbdkit-vddk-"
+"  -io vddk-file=FIL           Åsidosätt parametern file= för nbdkit-vddk-"
 "plugin\n"
 "  -io vddk-libdir=LIBDIR       VDDK-bibliotekets överordnade katalog\n"
 "  -io vddk-nfchostport=PORT    VDDK nfchostport\n"
@@ -904,7 +902,7 @@ msgstr "Installerar firstboot-kommandot: %s"
 
 #: common/mlcustomize/customize_run.ml:200
 msgid "Installing firstboot packages: %s"
-msgstr "Installerar firstboot-paketen: %s"
+msgstr "Installerar firstboot-paket: %s"
 
 #: common/mlcustomize/customize_run.ml:207
 msgid "Installing firstboot script: %s"
@@ -1070,7 +1068,7 @@ msgstr ""
 "                               Ange typen av genererad OVF (standard: "
 "ovirtexp)\n"
 "\n"
-"För varje disk måste du ange ett av vart och ett av följande alternativ:\n"
+"För varje disk måste du ange vart och ett av följande alternativ en gång:\n"
 "\n"
 "  -oo vdsm-image-uuid=UUID     Avbildningskatalogens UUID\n"
 "  -oo vdsm-vol-uuid=UUID       Diskvolymens UUID\n"
@@ -1100,7 +1098,7 @@ msgstr ""
 "  -oo create=false    Skapa inte utdiskarna\n"
 "  -oo disk=disk1      Ange filnamn för utdisken (om det används måste det\n"
 "                          anges en gång per disk, annars används sökvägen "
-"-os)\n"
+"som anges med -os)\n"
 
 #: output/output_libvirt.ml:47
 msgid ""
@@ -1141,7 +1139,7 @@ msgstr "Läs anpassningskommandon från fil"
 
 #: common/mltools/tools_utils.ml:429
 msgid "Read passphrases from stdin"
-msgstr "Läs lösenfraser från standard in"
+msgstr "Läs lösenfraser från standardinmatningen"
 
 #: common/mlcustomize/customize_cmdline.ml:446
 msgid "Recursively truncate all files in directory"
@@ -1149,7 +1147,7 @@ msgstr "Kapa rekursivt alla filer i katalogen"
 
 #: common/mlcustomize/customize_run.ml:307
 msgid "Recursively truncating: %s"
-msgstr "Kapning rekursivt: %s"
+msgstr "Kapar rekursivt: %s"
 
 #: v2v/v2v.ml:247
 msgid "Rename guest when converting"
@@ -1181,7 +1179,7 @@ msgstr "Kör upp till N instanser av nbdcopy parallellt"
 
 #: open/open.ml:188
 msgid "Running external command"
-msgstr "Kör externt kommando"
+msgstr "Kör ett externt kommando"
 
 #: common/mlcustomize/customize_run.ml:316
 msgid "Running touch: %s"
@@ -1245,11 +1243,11 @@ msgstr "Rensar: %s"
 
 #: common/mlcustomize/customize_cmdline.ml:399
 msgid "Set an extended attribute, including SELinux label"
-msgstr ""
+msgstr "Ange ett utökat attribut, inklusive SELinux-etiketten"
 
 #: common/mlcustomize/customize_run.ml:288
 msgid "Set extended attribute %s on %s"
-msgstr ""
+msgstr "Ange det utökade attributet %s på %s"
 
 #. in-place/in_place.ml:183
 #: v2v/v2v.ml:219 open/open.ml:76 inspector/inspector.ml:173
@@ -1380,16 +1378,16 @@ msgid ""
 "The Virt machine has no support for IDE. Please report a bug for virt-v2v -- "
 "refer to virt-v2v(1) section \"BUGS\"."
 msgstr ""
-"Virt-maskinen saknar stöd för IDE. Rapportera ett fel för virt-v2v; se "
-"avsnittet ”BUGS” i virt-v2v(1)."
+"Den virtuella maskinen saknar stöd för IDE. Rapportera ett fel för virt-v2v; "
+"se avsnittet ”BUGS” i virt-v2v(1)."
 
 #: output/output_qemu.ml:272
 msgid ""
 "The Virt machine has no support for floppies. Please report a bug for virt-"
 "v2v -- refer to virt-v2v(1) section \"BUGS\"."
 msgstr ""
-"Virt-maskinen saknar stöd för disketter. Rapportera ett fel för virt-v2v; se "
-"avsnittet ”BUGS” i virt-v2v(1)."
+"Den virtuella maskinen saknar stöd för disketter. Rapportera ett fel för "
+"virt-v2v; se avsnittet ”BUGS” i virt-v2v(1)."
 
 #: lib/create_ovf.ml:785
 msgid ""
@@ -1419,7 +1417,7 @@ msgstr "Kapa en fil till storleken noll"
 
 #: common/mlcustomize/customize_run.ml:303
 msgid "Truncating: %s"
-msgstr "Kapning: %s"
+msgstr "Kapar: %s"
 
 #: common/mlcustomize/customize_cmdline.ml:206
 msgid "UID:GID:PATH"
@@ -1570,11 +1568,11 @@ msgstr ""
 
 #: output/output_libvirt.ml:180
 msgid "cannot get libvirt domain capabilities: %s"
-msgstr "kan inte hämta libvirt-domänens funktioner: %s"
+msgstr "kan inte hämta libvirt-domänens kapabiliteter: %s"
 
 #: output/output_libvirt.ml:85
 msgid "cannot get libvirt hypervisor capabilities: %s"
-msgstr "kan inte hämta libvirt-hypervisorns funktioner: %s"
+msgstr "kan inte hämta libvirt-hypervisorns kapabiliteter: %s"
 
 #: v2v/v2v.ml:110 inspector/inspector.ml:101 in-place/in_place.ml:107
 msgid "cannot parse --mac \"%s\" parameter"
@@ -1738,8 +1736,8 @@ msgid ""
 "harmless.  Original error message: %s"
 msgstr ""
 "kunde inte återskapa Grub2-konfigurationsfilen (%s). Det kan innebära att "
-"Grub-utdata inte skickas till serieporten, men är annars ofarligt. "
-"Ursprungligt felmeddelande: %s"
+"Grub-utdata inte skickas till serieporten, men det bör i övrigt vara "
+"ofarligt. Ursprungligt felmeddelande: %s"
 
 #: output/output_libvirt.ml:156
 msgid "could not refresh libvirt pool ‘%s’: %s"
@@ -2047,11 +2045,11 @@ msgstr "internt fel: ogiltigt argument: %s"
 
 #: common/mldrivers/linux.ml:128
 msgid "internal error: is_file_owned: dpkg command returned no output"
-msgstr "internt fel: is_file_owned: kommandot dpkg returnerade ingen utdata"
+msgstr "internt fel: is_file_owned: kommandot dpkg returnerade inga utdata"
 
 #: common/mldrivers/linux.ml:133
 msgid "internal error: is_file_owned: unexpected output from dpkg command: %s"
-msgstr "internt fel: is_file_owned: oväntad utdata från kommandot dpkg: %s"
+msgstr "internt fel: is_file_owned: oväntat resultat från kommandot dpkg: %s"
 
 #: common/mldrivers/linux_bootloaders.ml:134
 msgid "internal error: regular expression did not match ‘%s’"
@@ -2133,7 +2131,7 @@ msgstr "kärnan %s finns inte i Grub-trädet %s"
 
 #: common/mltools/tools_utils.ml:547 common/mltools/tools_utils.ml:466
 msgid "killed by signal %d"
-msgstr "dödad av signal %d"
+msgstr "avslutad av signal %d"
 
 #: common/mltools/tools_utils.ml:241
 msgid "libguestfs error: %s"
@@ -2218,8 +2216,8 @@ msgid ""
 "\n"
 "See also the virt-v2v-input-vmware(1) manual."
 msgstr ""
-"nbdkit-pluginen för VDDK är inte installerad eller fungerar inte. Den krävs "
-"för att använda VDDK.\n"
+"VDDK-insticksmodulen för nbdkit är inte installerad eller fungerar inte. Den "
+"krävs för att använda VDDK.\n"
 "\n"
 "Det verkar som att du inte angav rätt sökväg med alternativet ”-io vddk-"
 "libdir”, eller att din VDDK-katalog är ofullständig. Där ska finnas ett "
@@ -2238,12 +2236,12 @@ msgid ""
 "\n"
 "See also the virt-v2v-input-vmware(1) manual."
 msgstr ""
-"nbdkit-pluginen för VDDK är inte installerad eller fungerar inte. Den krävs "
-"för att använda VDDK.\n"
+"VDDK-insticksmodulen för nbdkit är inte installerad eller fungerar inte. Den "
+"krävs för att använda VDDK.\n"
 "\n"
-"VDDK-pluginen aktiveras inte som standard när du kompilerar nbdkit. Läs "
-"instruktionerna i nbdkits källkod under ”plugins/vddk/README.VDDK” för att "
-"ta reda på hur pluginen aktiveras.\n"
+"VDDK-insticksmodulen aktiveras inte som standard när du kompilerar nbdkit. "
+"Läs instruktionerna i nbdkits källkod under ”plugins/vddk/README.VDDK” för "
+"att ta reda på hur insticksmodulen aktiveras.\n"
 "\n"
 "Se även manualen virt-v2v-input-vmware(1)."
 
@@ -2321,8 +2319,8 @@ msgid ""
 "\n"
 "See also the virt-v2v-input-vmware(1) manual."
 msgstr ""
-"nbdkit-pluginen nfc är inte installerad eller fungerar inte. Den krävs för "
-"att använda ”-it nfc”.\n"
+"nfc-insticksmodulen för nbdkit är inte installerad eller fungerar inte. Den "
+"krävs för att använda ”-it nfc”.\n"
 "\n"
 "Se även manualen virt-v2v-input-vmware(1)."
 
@@ -2333,8 +2331,8 @@ msgid ""
 "\n"
 "See also the virt-v2v-output-ovirt(1) manual."
 msgstr ""
-"nbdkit-pluginen python är inte installerad eller fungerar inte. Den krävs "
-"för att använda ”-o ovirt-upload”.\n"
+"Python-insticksmodulen för nbdkit är inte installerad eller fungerar inte. "
+"Den krävs för att använda ”-o ovirt-upload”.\n"
 "\n"
 "Se även manualen virt-v2v-output-ovirt(1)."
 
@@ -2357,32 +2355,32 @@ msgstr "nbdkit-cow-filter är inte installerat eller fungerar inte"
 
 #: input/nbdkit_curl.ml:35
 msgid "nbdkit-curl-plugin is not installed"
-msgstr "nbdkit-curl-plugin är inte installerat"
+msgstr "Modulen nbdkit-curl-plugin är inte installerad"
 
 #. input/input_disk.ml:53
 #: output/output.ml:181 output/output.ml:80 input/input_libvirt.ml:97
 msgid "nbdkit-file-plugin is not installed or not working"
-msgstr "nbdkit-file-plugin är inte installerat eller fungerar inte"
+msgstr "Modulen nbdkit-file-plugin är inte installerad eller fungerar inte"
 
 #: input/input_libvirt.ml:99 input/input_disk.ml:73
 msgid "nbdkit-nbd-plugin is not installed or not working"
-msgstr "nbdkit-nbd-plugin är inte installerat eller fungerar inte"
+msgstr "Modulen nbdkit-nbd-plugin är inte installerad eller fungerar inte"
 
 #: input/input_nfc.ml:210
 msgid "nbdkit-nfc-plugin is not installed"
-msgstr "nbdkit-nfc-plugin är inte installerat"
+msgstr "Modulen nbdkit-nfc-plugin är inte installerad"
 
 #: output/output_null.ml:60
 msgid "nbdkit-null-plugin is not installed or not working"
-msgstr "nbdkit-null-plugin är inte installerat eller fungerar inte"
+msgstr "Modulen nbdkit-null-plugin är inte installerad eller fungerar inte"
 
 #: input/nbdkit_ssh.ml:39
 msgid "nbdkit-ssh-plugin is not installed"
-msgstr "nbdkit-ssh-plugin är inte installerat"
+msgstr "Modulen nbdkit-ssh-plugin är inte installerad"
 
 #: input/input_vddk.ml:287
 msgid "nbdkit-vddk-plugin is not installed"
-msgstr "nbdkit-vddk-plugin är inte installerat"
+msgstr "Modulen nbdkit-vddk-plugin är inte installerad"
 
 #: lib/nbdkit.ml:56
 msgid "nbdkit: unexpected version in --dump-config: %s"
@@ -2516,7 +2514,7 @@ msgstr ""
 
 #: output/output.ml:133
 msgid "output mode only supports raw or qcow2 format (format: %s)"
-msgstr "utläget stöder endast formaten raw eller qcow2 (format: %s)"
+msgstr "utdataläget stöder endast formaten raw eller qcow2 (format: %s)"
 
 #: input/OVF.ml:276
 msgid ""
@@ -2595,7 +2593,7 @@ msgstr "det gick inte att ange slumpfrö för den här typen av gäst"
 
 #: input/parse_domain_from_vmx.ml:44
 msgid "remote vmx ‘%s’ could not be parsed as a URI"
-msgstr "fjärranslutna vmx-filen ”%s” kunde inte tolkas som en URI"
+msgstr "VMX-filen på fjärrservern ”%s” kunde inte tolkas som en URI"
 
 #. common/mlcustomize/inject_virtio_win.ml:399
 #. common/mlcustomize/inject_virtio_win.ml:394
@@ -2645,7 +2643,7 @@ msgstr "väljaren '%s': för många fält"
 
 #: lib/utils.ml:35
 msgid "signalled by signal %d"
-msgstr "avbröts av signal %d"
+msgstr "avslutades av signal %d"
 
 #: common/mlcustomize/guest_packages.ml:40
 msgid ""
@@ -2865,11 +2863,11 @@ msgstr[1] ""
 
 #: input/parse_libvirt_xml.ml:248
 msgid "this guest has no non-removable disks"
-msgstr "den här gästen har inga ej flyttbara diskar"
+msgstr "den här gästen har inga fasta diskar"
 
 #: output/output.ml:65
 msgid "this output module doesn't support copying more than %d disks"
-msgstr "den här utdatatmodulen stöder inte kopiering av fler än %d diskar"
+msgstr "den här utdatamodulen stöder inte kopiering av fler än %d diskar"
 
 #: common/mlcustomize/timezone.ml:35
 msgid "timezone '%s' does not exist, use a location like 'Europe/London'"
@@ -2889,7 +2887,7 @@ msgstr "oväntat filslut vid läsning av /dev/urandom"
 
 #: input/input_libvirt.ml:229
 msgid "unexpected output from the %s command"
-msgstr "oväntad utdata från kommandot %s"
+msgstr "oväntat resultat från kommandot %s"
 
 #: common/mltools/checksums.ml:58
 msgid "unhandled checksum type ‘%s’"
@@ -3022,7 +3020,7 @@ msgstr ""
 "\n"
 "När virt-v2v körs ansluts Cinder-volymerna till\n"
 "konverteringsapparaten. Namnet eller UUID:t måste därför vara namnet\n"
-"på den virtuella maskin i OpenStack där virt-v2v körs.\n"
+"på den virtuella maskinen i OpenStack där virt-v2v körs.\n"
 "\n"
 "Dessutom kan vanliga OpenStack-parametrar ”os-*” eller\n"
 "miljövariabler ”OS_*” användas.\n"
@@ -3210,7 +3208,7 @@ msgstr ""
 "\n"
 "Om du använder alternativet ”-i” i guestfish tar du bort det och använder i "
 "stället\n"
-"kommandona ”run” följt av ”list-filesystems”.\n"
+"kommandot ”run” följt av ”list-filesystems”.\n"
 "Därefter kan du montera önskade filsystem manuellt med kommandot\n"
 "”mount” eller ”mount-ro”.\n"
 "\n"
@@ -3244,7 +3242,7 @@ msgstr ""
 "\n"
 "Om du använder alternativet ”-i” i guestfish tar du bort det och använder i "
 "stället\n"
-"kommandona ”run” följt av ”list-filesystems”.\n"
+"kommandot ”run” följt av ”list-filesystems”.\n"
 "Därefter kan du montera önskade filsystem manuellt med kommandot\n"
 "”mount” eller ”mount-ro”.\n"
 "\n"
@@ -3280,7 +3278,7 @@ msgstr "Ange nyckel eller lösenfras (”%s”): "
 #: common/options/keys.c:189
 #, c-format
 msgid "size_t overflow"
-msgstr "överskridning av size_t"
+msgstr "heltalsöverflöde för size_t"
 
 #: common/options/keys.c:228
 #, c-format
@@ -3315,7 +3313,7 @@ msgstr "%s: Menade du att montera något av dessa filsystem?\n"
 #: common/options/options.c:304
 #, c-format
 msgid "cannot determine the subvolume for %s: %s (%d)"
-msgstr "kan inte fastställa under volymen för %s: %s (%d)"
+msgstr "kan inte fastställa subvolymen för %s: %s (%d)"
 
 #: common/options/uri.c:119
 #, c-format
@@ -3347,7 +3345,7 @@ msgstr "%s avslutades med felstatus %d"
 #: common/utils/utils.c:114
 #, c-format
 msgid "%s killed by signal %d (%s)"
-msgstr "%s dödades av signal %d (%s)"
+msgstr "%s avslutades av signal %d (%s)"
 
 #: common/utils/utils.c:118
 #, c-format
